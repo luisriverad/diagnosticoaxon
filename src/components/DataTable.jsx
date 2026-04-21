@@ -43,7 +43,7 @@ export default function DataTable({ storageKey, columns, rows = 10 }) {
   const cellInput = {
     background: "transparent",
     border: "none",
-    color: C.white,
+    color: C.text,
     fontFamily: "'Inter', sans-serif",
     fontSize: 12.5,
     padding: "8px 10px",

@@ -36,7 +36,7 @@ function QuickLink({ to, title, hint }) {
       }}
       onMouseEnter={(e) => {
         e.currentTarget.style.borderColor = C.yellow;
-        e.currentTarget.style.background = "#2a2d31";
+        e.currentTarget.style.background = "#f0f2f4";
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.borderColor = C.borderLight;
@@ -44,7 +44,7 @@ function QuickLink({ to, title, hint }) {
       }}
     >
       <div>
-        <div style={{ color: C.white, fontWeight: 600, fontSize: 13 }}>{title}</div>
+        <div style={{ color: C.text, fontWeight: 600, fontSize: 13 }}>{title}</div>
         {hint && <div style={{ color: C.textFaint, fontSize: 11, marginTop: 2 }}>{hint}</div>}
       </div>
       <span style={{ color: C.yellow, fontSize: 16, fontWeight: 700 }}>→</span>
@@ -58,7 +58,6 @@ export default function Dashboard() {
     <ToolShell
       tag="Paso 7 · Command Center"
       title="Bienvenido al cerebro de tu operación"
-      subtitle="Home"
       intro={`"${BRAND.tagline}" — Esta plataforma es la herramienta diaria del Especialista en Management para diagnosticar, diseñar y validar el Sistema de Inteligencia Empresarial del cliente antes de pasarlo al equipo técnico.`}
       maxWidth={1180}
     >
@@ -72,7 +71,7 @@ export default function Dashboard() {
 
       {/* Modelos */}
       <div style={{ marginBottom: 26 }}>
-        <h2 style={{ color: C.white, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
+        <h2 style={{ color: C.text, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
           Diagnóstico — 6 modelos
           <span style={{ color: C.textDim, fontSize: 11.5, fontWeight: 500, marginLeft: 8 }}>
             Scale-up vs. Turnaround · método de 6 pasos
@@ -87,7 +86,7 @@ export default function Dashboard() {
 
       {/* Design Thinking */}
       <div style={{ marginBottom: 26 }}>
-        <h2 style={{ color: C.white, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
+        <h2 style={{ color: C.text, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
           Design Thinking
           <span style={{ color: C.textDim, fontSize: 11.5, fontWeight: 500, marginLeft: 8 }}>
             Guía maestra a nivel proceso
@@ -139,7 +138,7 @@ export default function Dashboard() {
 
       {/* Lean */}
       <div>
-        <h2 style={{ color: C.white, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
+        <h2 style={{ color: C.text, fontSize: 16, fontWeight: 800, margin: "0 0 10px", letterSpacing: "-0.01em" }}>
           Lean Kaizen
           <span style={{ color: C.textDim, fontSize: 11.5, fontWeight: 500, marginLeft: 8 }}>
             Herramientas de plantilla

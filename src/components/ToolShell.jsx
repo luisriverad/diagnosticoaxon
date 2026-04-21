@@ -31,7 +31,7 @@ export default function ToolShell({ title, subtitle, tag, intro, children, maxWi
               fontWeight: 900,
               lineHeight: 1.1,
               letterSpacing: "-0.02em",
-              color: C.white,
+              color: C.text,
             }}
           >
             {title}

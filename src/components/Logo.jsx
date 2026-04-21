@@ -10,7 +10,7 @@ export default function Logo({ size = 32, showText = true }) {
       </svg>
       {showText && (
         <div style={{ display: "flex", flexDirection: "column", lineHeight: 1 }}>
-          <span style={{ color: C.white, fontSize: 18, fontWeight: 900, letterSpacing: "0.14em" }}>AXON</span>
+          <span style={{ color: C.text, fontSize: 18, fontWeight: 900, letterSpacing: "0.14em" }}>AXON</span>
           <span style={{ color: C.yellow, fontSize: 9.5, fontWeight: 600, letterSpacing: "0.18em", marginTop: 2 }}>COMMAND CENTER</span>
         </div>
       )}

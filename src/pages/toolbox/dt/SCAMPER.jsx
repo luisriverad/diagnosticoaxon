@@ -7,13 +7,13 @@ import { C } from "../../../theme";
 const SLUG = "dt.scamper";
 
 const OPS = [
-  { k: "S", key: "substitute", label: "Substituir",     en: "Substitute",  hint: "¿Qué podemos cambiar por otra cosa?" },
-  { k: "C", key: "combine",    label: "Combinar",       en: "Combine",     hint: "¿Qué podemos fusionar?" },
-  { k: "A", key: "adapt",      label: "Adaptar",        en: "Adapt",       hint: "¿Qué podemos ajustar o copiar de otro lado?" },
-  { k: "M", key: "modify",     label: "Modificar",      en: "Modify",      hint: "¿Qué podemos magnificar o minimizar?" },
-  { k: "P", key: "putToUse",   label: "Poner otro uso", en: "Put to use",  hint: "¿Cómo podemos usar esto de otra forma?" },
-  { k: "E", key: "eliminate",  label: "Eliminar",       en: "Eliminate",   hint: "¿Qué podemos quitar sin romper el sistema?" },
-  { k: "R", key: "reverse",    label: "Reorganizar",    en: "Reverse",     hint: "¿Qué podemos invertir o reordenar?" },
+  { k: "S", key: "substitute", label: "Substituir",     hint: "¿Qué podemos cambiar por otra cosa?" },
+  { k: "C", key: "combine",    label: "Combinar",       hint: "¿Qué podemos fusionar?" },
+  { k: "A", key: "adapt",      label: "Adaptar",        hint: "¿Qué podemos ajustar o copiar de otro lado?" },
+  { k: "M", key: "modify",     label: "Modificar",      hint: "¿Qué podemos magnificar o minimizar?" },
+  { k: "P", key: "putToUse",   label: "Poner otro uso", hint: "¿Cómo podemos usar esto de otra forma?" },
+  { k: "E", key: "eliminate",  label: "Eliminar",       hint: "¿Qué podemos quitar sin romper el sistema?" },
+  { k: "R", key: "reverse",    label: "Reorganizar",    hint: "¿Qué podemos invertir o reordenar?" },
 ];
 
 export default function SCAMPER() {
@@ -48,8 +48,8 @@ export default function SCAMPER() {
               {op.k}
             </div>
             <div style={{ flex: 1, padding: 14 }}>
-              <div style={{ color: C.white, fontWeight: 700, fontSize: 14 }}>
-                {op.label} <span style={{ color: C.textDim, fontWeight: 500, fontSize: 11.5 }}>({op.en})</span>
+              <div style={{ color: C.text, fontWeight: 700, fontSize: 14 }}>
+                {op.label}
               </div>
               <div style={{ color: C.textFaint, fontSize: 11, marginBottom: 8, fontStyle: "italic" }}>{op.hint}</div>
               <TextArea storageKey={`${SLUG}.${op.key}`} placeholder="Ideas generadas..." rows={3} />
@@ -58,7 +58,7 @@ export default function SCAMPER() {
         ))}
       </div>
 
-      <Card title="Top 3 ideas elegidas para prototipar" subtitle="Selected ideas" accent="yellow" style={{ marginTop: 14 }}>
+      <Card title="Top 3 ideas elegidas para prototipar" accent="yellow" style={{ marginTop: 14 }}>
         <TextArea storageKey={`${SLUG}.top`} placeholder="Las 3 con mayor impacto / viabilidad." rows={4} />
       </Card>
     </ToolShell>

@@ -19,7 +19,7 @@ function Calc() {
     background: C.inputBg,
     border: `1px solid ${C.borderFaint}`,
     borderRadius: 8,
-    color: C.white,
+    color: C.text,
     fontFamily: "'Inter', sans-serif",
     fontSize: 13.5,
     padding: "10px 12px",

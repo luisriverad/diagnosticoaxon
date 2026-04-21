@@ -1,40 +1,40 @@
 // AXON — Sistema de diseño
-// Color principal: Amarillo AXON #f4c828 sobre Dark Charcoal.
+// Color principal: Amarillo AXON #f4c828 sobre fondos claros.
 // Tono: directo, confiado, técnico sin ser frío, aspiracional sin ser cursi.
 
 export const C = {
   // Backgrounds
-  dark: "#1a1d20",
-  charcoal: "#1f2225",
-  cardBg: "#24272b",
-  cardBgAlt: "#292d31",
-  inputBg: "#2a2e32",
-  gray: "#3c4045",
+  dark: "#f5f6f8",
+  charcoal: "#ffffff",
+  cardBg: "#ffffff",
+  cardBgAlt: "#f7f8fa",
+  inputBg: "#f0f2f4",
+  gray: "#dde0e4",
 
   // AXON yellow scale
-  yellow: "#f4c828",
-  yellowHover: "#ffd944",
-  yellowMuted: "#c9a41f",
-  yellowSoft: "rgba(244,200,40,0.12)",
+  yellow: "#d4a800",
+  yellowHover: "#c9a000",
+  yellowMuted: "#a88500",
+  yellowSoft: "rgba(212,168,0,0.12)",
 
   // Borders
-  border: "rgba(244,200,40,0.3)",
-  borderLight: "rgba(244,200,40,0.15)",
-  borderFaint: "rgba(244,200,40,0.08)",
-  borderDivider: "rgba(255,255,255,0.08)",
+  border: "rgba(212,168,0,0.5)",
+  borderLight: "rgba(212,168,0,0.28)",
+  borderFaint: "rgba(212,168,0,0.15)",
+  borderDivider: "rgba(0,0,0,0.08)",
 
   // Text
   white: "#ffffff",
-  text: "#ffffff",
-  textSoft: "rgba(255,255,255,0.72)",
-  textMuted: "rgba(255,255,255,0.5)",
-  textDim: "rgba(255,255,255,0.35)",
-  textFaint: "rgba(255,255,255,0.2)",
+  text: "#111213",
+  textSoft: "rgba(17,18,19,0.75)",
+  textMuted: "rgba(17,18,19,0.55)",
+  textDim: "rgba(17,18,19,0.38)",
+  textFaint: "rgba(17,18,19,0.22)",
 
   // Semantic
-  success: "#71b248",
-  warning: "#f4c828",
-  danger: "#ef4444",
+  success: "#3d8b1a",
+  warning: "#d4a800",
+  danger: "#dc2626",
 };
 
 export const F = {

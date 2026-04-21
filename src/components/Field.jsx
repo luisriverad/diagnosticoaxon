@@ -6,7 +6,7 @@ const baseInput = {
   background: C.inputBg,
   border: `1px solid ${C.borderFaint}`,
   borderRadius: 8,
-  color: C.white,
+  color: C.text,
   fontFamily: "'Inter', sans-serif",
   fontSize: 13.5,
   lineHeight: 1.55,
@@ -18,7 +18,7 @@ const baseInput = {
 
 function focusOn(e) {
   e.target.style.borderColor = C.yellow;
-  e.target.style.background = "#2f3338";
+  e.target.style.background = "#e8eaed";
 }
 function focusOff(e) {
   e.target.style.borderColor = C.borderFaint;

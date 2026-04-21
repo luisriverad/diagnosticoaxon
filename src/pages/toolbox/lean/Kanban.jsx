@@ -40,7 +40,7 @@ function Column({ id, label, en }) {
       </div>
       <div style={{ padding: 10, display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
         {items.map((card) => (
-          <div key={card.id} style={{ background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 8, padding: "10px 12px", fontSize: 12.5, color: C.white }}>
+          <div key={card.id} style={{ background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 8, padding: "10px 12px", fontSize: 12.5, color: C.text }}>
             <div style={{ marginBottom: 8 }}>{card.text}</div>
             <div style={{ display: "flex", gap: 4, flexWrap: "wrap" }}>
               {LANES.filter((l) => l.id !== id).map((l) => (
@@ -61,7 +61,7 @@ function Column({ id, label, en }) {
           onChange={(e) => setDraft(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && add()}
           placeholder="+ Nueva tarjeta"
-          style={{ flex: 1, background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 6, color: C.white, padding: "6px 10px", fontSize: 12, outline: "none" }}
+          style={{ flex: 1, background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 6, color: C.text, padding: "6px 10px", fontSize: 12, outline: "none" }}
         />
         <button onClick={add} style={{ background: C.yellow, color: "#1a1d20", border: "none", borderRadius: 6, padding: "6px 10px", fontWeight: 700, fontSize: 12, cursor: "pointer" }}>+</button>
       </div>

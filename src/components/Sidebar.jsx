@@ -13,7 +13,7 @@ const SECTION_LABEL = {
   padding: "18px 20px 8px",
 };
 
-function Item({ to, label, en, depth = 0, icon }) {
+function Item({ to, label, depth = 0, icon }) {
   return (
     <NavLink
       to={to}
@@ -32,10 +32,7 @@ function Item({ to, label, en, depth = 0, icon }) {
       })}
     >
       {icon && <span style={{ opacity: 0.7, display: "flex" }}>{icon}</span>}
-      <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.15 }}>
-        <span>{label}</span>
-        {en && <span style={{ fontSize: 9.5, color: C.textFaint, fontWeight: 500 }}>{en}</span>}
-      </span>
+      <span>{label}</span>
     </NavLink>
   );
 }
@@ -87,11 +84,11 @@ export default function Sidebar() {
       </div>
 
       <nav style={{ flex: 1, paddingBottom: 24 }}>
-        <Item to="/" label="Dashboard" en="Paso 7 · Home" />
+        <Item to="/" label="Dashboard" />
 
         <Group title="Modelos · Diagnóstico (6)">
           {MODELS.map((m) => (
-            <Item key={m.id} to={m.path} label={m.label} en={m.en} />
+            <Item key={m.id} to={m.path} label={m.label} />
           ))}
         </Group>
 
@@ -110,7 +107,7 @@ export default function Sidebar() {
                 {stage.label}
               </div>
               {stage.tools.map((t) => (
-                <Item key={t.id} to={t.path} label={t.label} en={t.en} depth={1} />
+                <Item key={t.id} to={t.path} label={t.label} depth={1} />
               ))}
             </div>
           ))}
@@ -118,7 +115,7 @@ export default function Sidebar() {
 
         <Group title="Toolbox · Lean Kaizen">
           {LEAN_TOOLS.map((t) => (
-            <Item key={t.id} to={t.path} label={t.label} en={t.en} />
+            <Item key={t.id} to={t.path} label={t.label} />
           ))}
         </Group>
       </nav>

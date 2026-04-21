@@ -13,7 +13,7 @@ export default function ModelPage({ slug, title, subtitle, tag, intro, sections,
     <ToolShell tag={tag} title={title} subtitle={subtitle} intro={intro} maxWidth={1180}>
       {/* Context header */}
       {contextFields && (
-        <Card title="Contexto del cliente" subtitle="Client context" accent="yellow" style={{ marginBottom: 18 }}>
+        <Card title="Contexto del cliente" accent="yellow" style={{ marginBottom: 18 }}>
           <Grid cols={3} gap={14}>
             {contextFields.map((f) => (
               <TextInput key={f.key} storageKey={`model.${slug}.ctx.${f.key}`} label={f.label} hint={f.hint} placeholder={f.placeholder} />
@@ -25,7 +25,7 @@ export default function ModelPage({ slug, title, subtitle, tag, intro, sections,
       {/* Sections */}
       <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
         {sections.map((sec) => (
-          <Card key={sec.key} title={sec.title} subtitle={sec.en}>
+          <Card key={sec.key} title={sec.title}>
             {sec.hint && (
               <p style={{ color: C.textDim, fontSize: 12, margin: "0 0 10px", fontStyle: "italic" }}>{sec.hint}</p>
             )}

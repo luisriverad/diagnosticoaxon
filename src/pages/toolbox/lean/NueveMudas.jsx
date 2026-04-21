@@ -40,7 +40,7 @@ export default function NueveMudas() {
               <span style={{ opacity: 0.7 }}>{m.en}</span>
             </div>
             <div style={{ padding: 12 }}>
-              <div style={{ color: C.white, fontWeight: 700, fontSize: 13.5 }}>{m.label}</div>
+              <div style={{ color: C.text, fontWeight: 700, fontSize: 13.5 }}>{m.label}</div>
               <div style={{ color: C.textFaint, fontSize: 11, fontStyle: "italic", margin: "3px 0 10px" }}>{m.hint}</div>
               <TextArea storageKey={`${SLUG}.${m.key}`} rows={5} placeholder="Observaciones + dónde se ve + costo estimado." />
             </div>

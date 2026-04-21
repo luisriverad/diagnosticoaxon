@@ -21,7 +21,7 @@ export default function JTBD() {
       </Grid>
 
       <Card title="Statement del Job To Be Done" subtitle="Core job statement" accent="yellow" style={{ marginBottom: 16 }}>
-        <div style={{ background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 10, padding: 18, color: C.white, fontSize: 15, lineHeight: 1.6 }}>
+        <div style={{ background: C.inputBg, border: `1px solid ${C.borderFaint}`, borderRadius: 10, padding: 18, color: C.text, fontSize: 15, lineHeight: 1.6 }}>
           <strong style={{ color: C.yellow }}>Cuando</strong>
           <TextArea storageKey={`${SLUG}.cuando`} placeholder="situación / contexto" rows={2} />
           <strong style={{ color: C.yellow, marginTop: 8, display: "block" }}>quiero</strong>

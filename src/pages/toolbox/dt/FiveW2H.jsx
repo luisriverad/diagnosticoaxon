@@ -50,7 +50,7 @@ export default function FiveW2H() {
               <span style={{ fontSize: 9.5, fontWeight: 700, letterSpacing: "0.12em", marginTop: 2 }}>{f.label}</span>
             </div>
             <div style={{ flex: 1, padding: 14 }}>
-              <div style={{ color: C.white, fontWeight: 700, fontSize: 14 }}>
+              <div style={{ color: C.text, fontWeight: 700, fontSize: 14 }}>
                 {f.es} <span style={{ color: C.textDim, fontWeight: 500, fontSize: 11.5 }}>({f.label})</span>
               </div>
               <div style={{ color: C.textFaint, fontSize: 11, marginBottom: 8 }}>{f.hint}</div>

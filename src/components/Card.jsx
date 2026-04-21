@@ -16,7 +16,7 @@ export default function Card({ title, subtitle, children, accent = "yellow", sty
         <div
           style={{
             background: accentColor,
-            color: accent === "yellow" ? "#1a1d20" : C.white,
+            color: accent === "yellow" ? "#1a1d20" : C.text,
             padding: "10px 14px",
             fontWeight: 700,
             fontSize: 12,
